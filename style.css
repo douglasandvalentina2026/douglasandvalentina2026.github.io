@@ -1,0 +1,48 @@
+/* fonts */
+@import url('https://fonts.googleapis.com/css2?family=Jacquard+12');
+
+@font-face { font-family: digicastle; src: url(fnt/DigiCastle.ttf); }
+@font-face { font-family: rainy; src: url(fnt/rainyhearts.ttf); }
+@font-face { font-family: gothy; src: url(fnt/GothicPixels.ttf); }
+@font-face { font-family: infernalda; src: url(fnt/Infernalda.ttf); }
+
+
+
+h1 {
+  /* font-family: 'Shrikhand', cursive !important; */
+  font-family: 'rainy', monospace !important;
+  color: #69798b !important;
+  font-size: 48px !important;
+  text-shadow: 3px 0px #fff;
+  -webkit-font-smoothing : none;
+}
+
+h2 {
+  /* font-family: 'Shrikhand', cursive !important; */
+  font-family: 'rainy', monospace !important;
+  color: #69798b !important;
+  font-size: 36px !important;
+  text-shadow: 3px 0px #fff;
+  -webkit-font-smoothing : none;
+}
+
+h3 {
+  /* font-family: 'Shrikhand', cursive !important; */
+  font-family: 'rainy', monospace !important;
+  color: #698b7d !important;
+  font-size: 24px !important;
+  -webkit-font-smoothing : none;
+}
+
+body {
+  font-family: 'rainy', courier !important;
+  font-size: 16px;
+  -webkit-font-smoothing : none;
+}
+
+
+
+#bg {
+    /* background-color: #15151a; */
+    background-color: #fffef4;
+}
