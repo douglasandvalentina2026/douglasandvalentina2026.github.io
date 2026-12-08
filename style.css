@@ -12,7 +12,7 @@ h1 {
   /* font-family: 'Shrikhand', cursive !important; */
   font-family: 'rainy', monospace !important;
   color: #69798b !important;
-  font-size: 48px !important;
+  font-size: 40px !important;
   text-shadow: 3px 0px #fff;
   -webkit-font-smoothing : none;
 }
@@ -21,7 +21,7 @@ h2 {
   /* font-family: 'Shrikhand', cursive !important; */
   font-family: 'rainy', monospace !important;
   color: #69798b !important;
-  font-size: 36px !important;
+  font-size: 24px !important;
   text-shadow: 3px 0px #fff;
   -webkit-font-smoothing : none;
 }
@@ -34,9 +34,10 @@ h3 {
   -webkit-font-smoothing : none;
 }
 
-body {
+p {
   font-family: 'rainy', courier !important;
   font-size: 16px;
+  color: #446 !important;
   -webkit-font-smoothing : none;
 }
 
