@@ -34,9 +34,16 @@ h3 {
   -webkit-font-smoothing : none;
 }
 
-p {
-  font-family: 'rainy', courier !important;
+/* p {
+  font-family: 'rainy', serif !important;
   font-size: 16px;
+  color: #446 !important;
+  -webkit-font-smoothing : none;
+} */
+
+p {
+  font-family: 'rainyy', serif !important;
+  font-size: 14px;
   color: #446 !important;
   -webkit-font-smoothing : none;
 }
