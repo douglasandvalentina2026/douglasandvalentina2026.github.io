@@ -30,7 +30,7 @@ h3 {
   /* font-family: 'Shrikhand', cursive !important; */
   font-family: 'rainy', monospace !important;
   color: #698b7d !important;
-  font-size: 24px !important;
+  font-size: 32px !important;
   -webkit-font-smoothing : none;
 }
 
@@ -44,6 +44,8 @@ h3 {
 p {
   font-family: 'rainyy', serif !important;
   font-size: 14px;
+  text-align: justify;
+  text-align-last: center;
   color: #446 !important;
   -webkit-font-smoothing : none;
 }
